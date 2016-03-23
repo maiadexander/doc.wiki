@@ -1,1 +1,1 @@
-.
+Welcome to the holdings wiki!
